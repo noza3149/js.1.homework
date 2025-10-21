@@ -1,0 +1,14 @@
+const firstName = "mariam";
+console.log(firstName);
+const lastName = "nozadze";
+console.log(lastName);
+let age = 21;
+console.log(age);
+age = 22;
+console.log(age);
+const eMail = "595191286mn@gmail.com";
+console.log(eMail);
+const phoneNumber = "511277330";
+console.log(`%c${phoneNumber}`, "color: red;");
+const isAdult = true;
+console.log(`%c${isAdult}`, "color: yellow;");
